@@ -13,15 +13,18 @@ license-files = [ "LICENSE" ]
 requires-python = ">=3.10"
 dynamic = [ "version" ]
 
+
 [[project.authors]]
 name = "Ярыкин Евгений"
 email = "pypi@zedzhen.ru"
 
-[project.entry-points."setuptools.finalize_distribution_options"]
-gitversion_simple = "gitversion_simple.integrations.setuptools_:finalize_distribution_options"
 
 [project.urls]
 source = "https://github.com/zedzhen/gitversion_simple"
+
+
+[project.entry-points."setuptools.finalize_distribution_options"]
+gitversion_simple = "gitversion_simple.integrations.setuptools_:finalize_distribution_options"
 
 [tool.gitversion_simple]
 vcs_root = "../.."
