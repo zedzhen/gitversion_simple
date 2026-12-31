@@ -2,6 +2,10 @@
 
 * There are no changes yet
 
+## v3.0.1 (31.12.2026)
+
+* Bump dependencies
+
 ## v3.0.0 (23.06.2026)
 
 * Update vcs-versioning from ~=1.1 to ~=2.1
